@@ -180,9 +180,129 @@ main button {
     margin-bottom: 70px;
 }
 
-.gallery img {
+.services-grid {
+    align-items: stretch;
+}
+
+.service-card {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 20px;
+    position: relative;
+    overflow: hidden;
+    min-height: 315px;
+    padding: 40px 42px;
+    border-radius: 45px;
+    border: 1px solid var(--black);
+    box-shadow: 0 5px 0 var(--black);
+    color: #000000;
+}
+
+.service-card--gray {
+    background-color: var(--gray);
+}
+
+.service-card--green {
+    background-color: var(--green);
+}
+
+.service-card--dark {
+    background-color: var(--black);
+    color: #FFFFFF;
+}
+
+.service-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    position: relative;
+    z-index: 1;
+}
+
+.service-title {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    margin: 0;
+    font-size: clamp(24px, 2.4vw, 34px);
+    font-weight: 500;
+    line-height: 1.15;
+}
+
+.service-title span {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 6px;
+    background-color: var(--green);
+    color: #000000;
+}
+
+.service-card.title-white .service-title span {
+    background-color: #FFFFFF;
+}
+
+.service-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    color: #000000;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.service-link:hover {
+    text-decoration: underline;
+}
+
+.service-link:focus-visible {
+    outline: 2px solid var(--green);
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+.service-link-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 41px;
+    height: 41px;
+    border-radius: 50%;
+    background-color: var(--black);
+    color: var(--green);
+    flex-shrink: 0;
+}
+
+.service-link-icon svg {
+    width: 19px;
+    height: 19px;
+}
+
+.service-card--dark .service-link {
+    color: #FFFFFF;
+}
+
+.service-card--dark .service-link-icon {
+    background-color: #FFFFFF;
+    color: var(--black);
+}
+
+.service-art {
+    flex: 0 1 48%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+}
+
+.service-art svg {
     width: 100%;
     height: auto;
+    max-height: 220px;
+    overflow: visible;
 }
 
 /* ---------- Proposal CTA ---------- */
@@ -1073,6 +1193,23 @@ footer .form button {
         gap: 20px;
     }
 
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-card {
+        min-height: 300px;
+        padding: 32px 28px;
+    }
+
+    .service-title {
+        font-size: 28px;
+    }
+
+    .service-art {
+        flex-basis: 45%;
+    }
+
     .container.proposal {
         padding: 30px 25px;
         margin-bottom: 70px;
@@ -1178,6 +1315,30 @@ footer .form button {
 @media (max-width: 520px) {
     .gallery {
         grid-template-columns: 1fr;
+    }
+
+    .service-card {
+        flex-direction: column;
+        min-height: 0;
+        gap: 24px;
+        padding: 28px 22px;
+        border-radius: 32px;
+    }
+
+    .service-content {
+        width: 100%;
+        gap: 24px;
+    }
+
+    .service-title {
+        font-size: 26px;
+    }
+
+    .service-art {
+        flex-basis: auto;
+        align-self: flex-end;
+        width: 200px;
+        max-width: 100%;
     }
 
     .hero button {
