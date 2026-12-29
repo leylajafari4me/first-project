@@ -603,9 +603,25 @@ main button {
 }
 
 .arrow {
+    background: none;
+    border: none;
+    padding: 0;
+    font-family: inherit;
+    line-height: 1;
     color: white;
     font-size: 25px;
+    cursor: pointer;
     user-select: none;
+}
+
+.arrow:hover {
+    opacity: 0.8;
+}
+
+.arrow:focus-visible {
+    outline: 2px solid var(--green);
+    outline-offset: 4px;
+    border-radius: 4px;
 }
 
 .arrow.left {

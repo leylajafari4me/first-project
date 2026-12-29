@@ -1,6 +1,6 @@
 # Positivus Landing Page
 
-Static single-page marketing website built with plain HTML and CSS (no JavaScript, no build tools).
+Static single-page marketing website built with plain HTML, CSS, and a small progressive-enhancement script (no dependencies, no build tools).
 
 ## Project Structure
 
@@ -9,6 +9,8 @@ Static single-page marketing website built with plain HTML and CSS (no JavaScrip
 ├── index.html                  # Main page markup
 ├── css/
 │   └── style.css               # All styles, including responsive media queries
+├── js/
+│   └── script.js               # Testimonial slider arrows, keyboard and swipe support
 ├── assets/
 │   └── images/
 │       ├── logo.png
