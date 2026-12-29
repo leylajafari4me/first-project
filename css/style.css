@@ -106,12 +106,12 @@ main button {
     gap: 40px;
 }
 
-.hero > div:first-child {
+.hero>div:first-child {
     flex: 1 1 531px;
     min-width: 0;
 }
 
-.hero > div:last-child {
+.hero>div:last-child {
     flex: 1 1 600px;
     min-width: 0;
     display: flex;
@@ -255,7 +255,7 @@ main button {
 }
 
 .service-link:hover {
-    text-decoration: underline;
+    text-decoration: underline
 }
 
 .service-link:focus-visible {
@@ -367,12 +367,12 @@ main button {
     margin-bottom: 70px;
 }
 
-.container.table > div {
+.container.table>div {
     padding-right: 30px;
     padding-left: 30px;
 }
 
-.container.table > div:not(:last-child) {
+.container.table>div:not(:last-child) {
     border-right: 1px solid #FFFFFF;
 }
 
@@ -541,7 +541,7 @@ main button {
     min-height: 102px;
 }
 
-.card .profile > img {
+.card .profile>img {
     width: 102px;
     height: 102px;
     object-fit: contain;
@@ -1046,7 +1046,7 @@ footer .form button {
         align-items: flex-start;
     }
 
-    .hero > div:last-child {
+    .hero>div:last-child {
         width: 100%;
     }
 
@@ -1077,11 +1077,11 @@ footer .form button {
         padding: 45px 30px;
     }
 
-    .container.table > div {
+    .container.table>div {
         padding: 0;
     }
 
-    .container.table > div:not(:last-child) {
+    .container.table>div:not(:last-child) {
         border-right: none;
         border-bottom: 1px solid #FFFFFF;
         padding-bottom: 30px;
@@ -1355,7 +1355,7 @@ footer .form button {
         min-height: 0;
     }
 
-    .card .profile > img {
+    .card .profile>img {
         width: 80px;
         height: 80px;
     }
